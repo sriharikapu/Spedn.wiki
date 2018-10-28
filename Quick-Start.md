@@ -40,7 +40,7 @@ Build # Spedn
 $ cd spedn/spedn
 $ stack install
 ```
-# Your First contract
+# Your first Smart contract
 ```
 contract ExpiringTip(Ripemd160 alice, Ripemd160 bob) {
 
