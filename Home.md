@@ -1,6 +1,5 @@
 Welcome to the Spedn wiki!
 
-=================================
 
 ![logo](https://github.com/sriharikapu/Spedn/blob/master/images/bch-s.png?raw=true)
 
