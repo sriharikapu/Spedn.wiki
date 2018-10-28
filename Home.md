@@ -2,7 +2,7 @@ Welcome to the Spedn wiki!
 
 =================================
 
-![logo](https://github.com/sriharikapu/Spedn/blob/master/images/Interested%20in%20trading%20join%20us%20in%20(2).png?raw=true)
+![logo](https://github.com/sriharikapu/Spedn/blob/master/images/bch-s.png?raw=true)
 
 Spedn is a high level smart contracts language for Bitcoin Cash.
 It is designed for explicity and safety:
